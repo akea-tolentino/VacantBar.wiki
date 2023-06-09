@@ -51,7 +51,7 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | bigint    | not null, primary key          |
-| `description`        | string    | not null                       |
+| `descriptor`        | string    | not null                       |
 | `bar_id`             | string    | not null, indexed, foreign_key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
