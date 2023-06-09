@@ -30,7 +30,7 @@
 + has many `booked_guests` through `reservations`
 + has many `tags`
   
-## `Reservations`
+## `reservations`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
@@ -47,7 +47,7 @@
 + `belongs_to bar`
 + `belongs_to user
 
-## `Tags`
+## `tags`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | bigint    | not null, primary key          |
