@@ -69,6 +69,8 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | bigint    | not null, primary key          |
+| `bar_id`             | bigint    | not null, indexed, foreign_key |
 | `descriptor`         | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
++ index on `:bar_id`
