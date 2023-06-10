@@ -23,12 +23,13 @@
 | `id`                 | bigint    | not null, primary key          |
 | `name`               | string    | not null                       |
 | `address`            | string    | not null                       |
+| `type`               | string    |                                |
+| `price`              | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 + has many `reservations`
 + has many `booked_guests` through `reservations`
-+ has many `tags`
   
 ## `reservations`
 | column name       | data type | details                        |
@@ -47,14 +48,27 @@
 + `belongs_to bar`
 + `belongs_to user
 
+## `reviews`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | bigint    | not null, primary key          |
+| `user_id`         | bigint    | not null, indexed, foreign key |
+| `bar_id`          | bigint    | not null, indexed, foreign key |  
+| `rating`          | integer   | not null       
+| `body`            | text      | not null                       |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `user_id` references `users`  
++ `bar_id` references `bars`
++ index on `[:bar_id, :user_id], unique: true`
++ `belongs_to bar`
++ `belongs_to user
+
 ## `tags`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | bigint    | not null, primary key          |
-| `descriptor`        | string    | not null                       |
-| `bar_id`             | string    | not null, indexed, foreign_key |
+| `descriptor`         | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
-
-+ index on `bar_id, unique: true`
-+ `belongs_to bar`
