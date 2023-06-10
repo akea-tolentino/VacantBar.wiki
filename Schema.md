@@ -44,7 +44,7 @@
 
 + `user_id` references `users`  
 + `bar_id` references `bars`
-+ index on `[:bar_id, :user_id], unique: true`
++ index on `[:bar_id, :user_id], unique: false`
 + `belongs_to bar`
 + `belongs_to user
 
