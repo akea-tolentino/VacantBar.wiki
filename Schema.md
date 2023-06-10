@@ -23,6 +23,7 @@
 | `id`                 | bigint    | not null, primary key          |
 | `name`               | string    | not null                       |
 | `address`            | string    | not null                       |
+| `description`        | text      |                                |
 | `type`               | string    |                                |
 | `price`              | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
@@ -37,7 +38,7 @@
 | `id`              | bigint    | not null, primary key          |
 | `user_id`         | bigint    | not null, indexed, foreign key |
 | `bar_id`          | bigint    | not null, indexed, foreign key |
-| `num_guests`      | int       | not null                       |          
+| `num_guests`      | integer   | not null                       |          
 | `time`            | datetime  | not null                       |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
