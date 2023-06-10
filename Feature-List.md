@@ -26,7 +26,7 @@ VacantBar, an OpenTable clone, is a reservation application that allows users to
   + Users can search for bars by tags
   + Users can search for bars by name
 
-### 6. Tags (06/25, 1 day)
+### 6. Tags (06/24, 1 day)
   + Restaurants can be assigned tags to classify them
   + Tags can be used to search for restaurants
 
