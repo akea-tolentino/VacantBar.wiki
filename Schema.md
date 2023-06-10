@@ -53,18 +53,18 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
-| `user_id`         | bigint    | not null, indexed, foreign key |
+| `author_id`       | bigint    | not null, indexed, foreign key |
 | `bar_id`          | bigint    | not null, indexed, foreign key |  
-| `rating`          | integer   | not null       
+| `rating`          | integer   | not null                       |
 | `body`            | text      | not null                       |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ `user_id` references `users`  
++ `author_id` references `users`  
 + `bar_id` references `bars`
-+ index on `[:bar_id, :user_id], unique: true`
++ index on `[:bar_id, :author_id]`
 + `belongs_to bar`
-+ `belongs_to user
++ `belongs_to user`
 
 ## `tags`
 | column name          | data type | details                        |
