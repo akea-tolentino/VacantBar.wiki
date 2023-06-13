@@ -27,6 +27,7 @@
 | `description`        | text      |                                |
 | `type`               | string    |                                |
 | `price`              | string    | not null                       |
+| `capacity`           | integer   | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
@@ -39,7 +40,8 @@
 | `id`              | bigint    | not null, primary key          |
 | `user_id`         | bigint    | not null, indexed, foreign key |
 | `bar_id`          | bigint    | not null, indexed, foreign key |
-| `num_guests`      | integer   | not null                       |          
+| `num_guests`      | integer   | not null                       |
+| `seating_option`  | string    |                                |
 | `time`            | datetime  | not null                       |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
