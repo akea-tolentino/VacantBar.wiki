@@ -4,16 +4,22 @@
   + `BarIndex`
     + `BarIndexItem`
       + `ReservationIndex`
+
 + `/login`
   + `SessionForm`
+
 + `/signup`
   + `SessionForm`
-+ `/bar/:Id`
+
++ `/bars`
+  + `BarIndex`
++ `/bars/:Id`
   + `BarIndexItem`
-    + `BarIndex`
-      + `BarIndexItem`
+    + `ReservationIndex`
+      + `ReservationIndexItem`
     + `ReviewIndex`
       + `ReviewIndexItem`
+
 + `/users/:userId`
   + `ProfileComponent`
   + `ReservationIndex`
@@ -21,9 +27,22 @@
   + `ReviewIndex`
     + `ReviewIndexItem`
 
-+ `/review/new`
++ `/reservations`
+  + `ReservationIndex
+    + `ReservationIndexItem`
++ `/reservations/:reservationId`
+  + `ReservationIndexItem
++ `reservations/:reservationId/edit`
+  + `ReservationForm`
+
++ `/reviews/new`
   + `ReviewForm`
-+ `/review/:reviewId`
-  + `ReviewShow`
 + `/review/:reviewId/edit`
   + `ReviewForm`
+
++ `/tags`
+  + `TagsIndex`
+    + `TagsIndexItem`
++ `/tags/:id`
+  + `TagsIndexItem`
+    + `BarIndex`
