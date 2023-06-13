@@ -7,7 +7,7 @@
 ## API Endpoints
 
 ### `users`
-+ `GET /api/users` - returns the current user's information of reservations made and reviews left
++ `GET /api/users/:id` - returns the current user's information of reservations made and reviews left
 + `POST /api/users` - sign up
 
 ### `session`
