@@ -56,7 +56,8 @@
            userId: 111,
            barId: 2,
            numGuests: 4,
-           time: 7:00 PM
+           time: 19:00 
+           seating_option: "bar",
         }
     }
   },
