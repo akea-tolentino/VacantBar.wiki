@@ -1,0 +1,29 @@
+## Frontend Routes
++ `/`
+  + `ReservationForm`
+  + `BarIndex`
+    + `BarIndexItem`
+      + `ReservationIndex`
++ `/login`
+  + `SessionForm`
++ `/signup`
+  + `SessionForm`
++ `/bar/:Id`
+  + `BarIndexItem`
+    + `BarIndex`
+      + `BarIndexItem`
+    + `ReviewIndex`
+      + `ReviewIndexItem`
++ `/users/:userId`
+  + `ProfileComponent`
+  + `ReservationIndex`
+    + `ReservationIndexItem`
+  + `ReviewIndex`
+    + `ReviewIndexItem`
+
++ `/review/new`
+  + `ReviewForm`
++ `/review/:reviewId`
+  + `ReviewShow`
++ `/review/:reviewId/edit`
+  + `ReviewForm`
