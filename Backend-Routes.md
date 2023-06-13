@@ -9,6 +9,7 @@
 ### `users`
 + `GET /api/users/:id` - returns the current user's information of reservations made and reviews left
 + `POST /api/users` - sign up
++ `PATCH /api/users/:id` - edit an existing user
 
 ### `session`
 + `GET /api/session` - restore session
@@ -30,6 +31,13 @@
 + `DELETE /api/reservations/:id` - remove a reservation
 
 ### `reviews`
-+ `POST /api/bars/reviews` - create a review
++ `POST /api/reviews` - create a review
 + `PATCH /api/reviews/:id` - edit a review
 + `DELETE /api/reviews/:id` - delete a review
+
+### `tags`
++ `GET /api/tags` - returns relevant tags (filtered by `data`/`params`)
++ `GET /api/tags/:id` - returns tag
++ `POST /api/tags` - create a tag
++ `PATCH /api/tags/:id` - edit a tag
++ `DELETE /api/tags/:id` - delete a tag
