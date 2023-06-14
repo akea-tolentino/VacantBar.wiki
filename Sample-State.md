@@ -9,6 +9,7 @@
         description: "Innovative cocktails & a menu of contemporary Asian-inspired food & desserts in a stylish locale.",
         type: "cocktail",
         price: 2,
+        image_urls: []
       },
       2: {
         id: 2,
@@ -17,6 +18,7 @@
         description: "Late-night, wood-clad eatery offering Korean street fare such as corn cheese & spicy fried chicken.",
         type: "korean-eatery",
         price: 2,
+        image_urls: []
       },
       3: {
         id: 3,
@@ -25,6 +27,7 @@
         description: "Late-night, soju pub inspired by pocha, street vendors that originally served food out of covered wagons in Korea.",
         type: "korean-eatery",
         price: 2,
+        image_urls: []
       },
        tags: {
         15: {
