@@ -19,9 +19,6 @@
 ### `bars`
 + `GET /api/bars` - returns relevant bars (filtered by `data`/`params`)
 + `GET /api/bars/:id` - returns bar
-+ `POST /api/bars` - creates a bar
-+ `PATCH /api/bars/:id` - edit a bar's information
-+ `DELETE /api/bars/:id` - remove a bar
 
 ### `reservations`
 + `GET /api/reservations` - returns relevant reservations (filtered by `data`/`params`)
@@ -38,6 +35,3 @@
 ### `tags`
 + `GET /api/tags` - returns relevant tags (filtered by `data`/`params`)
 + `GET /api/tags/:id` - returns tag
-+ `POST /api/tags` - create a tag
-+ `PATCH /api/tags/:id` - edit a tag
-+ `DELETE /api/tags/:id` - delete a tag
