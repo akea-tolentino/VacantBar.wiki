@@ -5,6 +5,7 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
 | `email`           | string    | not null, indexed, unique |
+| `phone`           | string    | not null, indexed, unique |
 | `fname`           | string    | not null                  |
 | `lname`           | string    | not null                  |
 | `password_digest` | string    | not null                  |
@@ -13,6 +14,7 @@
 | `updated_at`      | datetime  | not null                  |
 
 + index on `email, unique: true`
++ index on `phone, unique: true`
 + index on `session_token, unique: true`
 + `has_many reservations`
 + `has_many reviews`
