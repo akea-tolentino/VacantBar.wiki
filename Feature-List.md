@@ -14,7 +14,6 @@ VacantBar, an OpenTable clone, is a reservation application that allows users to
   + Users can browse bars
   + Users can filter for a list of bars by area, name
   + Users can access the location of bars
-  + Bars have a review section
 
 ### 4. Reservations (06/20, 2 days)
   + Logged in users can make reservations
@@ -26,12 +25,13 @@ VacantBar, an OpenTable clone, is a reservation application that allows users to
   + Users can search for bars by tags
   + Users can search for bars by name
 
-### 6. Tags (06/24, 1 day)
-  + Restaurants can be assigned tags to classify them
-  + Tags can be used to search for restaurants
+### 6. Reviews (06/24, 2 day)
+  + Logged in Users can create a review for a bar
+  + Logged in Users can update a review for a bar
 
-### 7. Production README (06/25, 0.5 days)
+### 7. Production README (06/26, 0.5 days)
 
 ### Bonus Features
+  + Bars are classified with tags
   + Users have a profile page/dashboard
   + User profile displays their upcoming reservations and previous reviews
