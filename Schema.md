@@ -52,7 +52,7 @@
 + `bar_id` references `bars`
 + index on `[:bar_id, :user_id], unique: false`
 + `belongs_to bar`
-+ `belongs_to user
++ `belongs_to user`
 
 ## `reviews`
 | column name       | data type | details                        |
