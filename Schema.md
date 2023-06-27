@@ -43,8 +43,8 @@
 | `user_id`         | bigint    | not null, indexed, foreign key |
 | `bar_id`          | bigint    | not null, indexed, foreign key |
 | `num_guests`      | integer   | not null                       |
-| `seating_option`  | string    |                                |
-| `time`            | datetime  | not null                       |
+| `date`.           | date      | not null                       |
+| `time`            | time      | not null                       |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
